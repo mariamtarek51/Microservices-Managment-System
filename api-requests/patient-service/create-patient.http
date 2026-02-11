@@ -1,0 +1,14 @@
+### Post request to create patient
+POST http://lb-409286e5.elb.localhost.localstack.cloud:4004/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+"name":"lily",
+  "address": "alexwest,alex",
+  "dateOfBirth": "2001-08-08",
+  "email": "lily@gmail.com",
+  "registerDate": "2025-12-01"
+}
+
+###

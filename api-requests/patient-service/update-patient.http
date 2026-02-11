@@ -1,0 +1,13 @@
+### update request to update patient record
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174001
+Content-Type: application/json
+
+{
+  "name":"mariam",
+  "address": "miami,alex",
+  "dateOfBirth": "2001-05-21",
+  "email": "mariamtarek@gmail.com"
+
+}
+
+###

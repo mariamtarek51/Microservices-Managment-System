@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-02-04T06:34:52.151+00:00",
+  "path": "/api/patients",
+  "status": 500,
+  "error": "Internal Server Error",
+  "requestId": "8ad7d470-6"
+}

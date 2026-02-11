@@ -1,0 +1,13 @@
+package com.pm.patientservice.repoistory;
+
+import com.pm.patientservice.model.Patient;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.UUID;
+
+@Repository
+public interface PatientRepoistory extends JpaRepository<Patient, UUID> {
+    boolean existsByEmail(String email);
+
+}
