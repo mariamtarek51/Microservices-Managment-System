@@ -23,7 +23,7 @@ The code follows a layered, testable structure so each service can be run indepe
 
 ## Architecture
 
-![Architecture diagram](images/my-photo.png)
+![Architecture diagram](architecture.png)
 
 **Key components (from diagram):**
 
